@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="URLShortener.API/URLShortener.API.csproj" Id="d74c5132-35ff-4953-b67b-05fd5aea9796" />
+  <Project Path="URLShortener.Services/URLShortener.Services.csproj" Id="ec1804ae-760b-4273-b22a-d0366ec17091" />
+</Solution>
